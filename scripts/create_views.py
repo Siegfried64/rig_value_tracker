@@ -13,14 +13,13 @@ sql_vars = {
 }
 
 # sql logic files
-sql_path = cfg["paths"]["sql_raw"] / "raw_products.sql"
-
-# sql variables
-sql = sql_path.read_text()
-sql = sql.format(**sql_vars)
-
-
+sql_files = [
+    cfg["paths"]["sql_raw"] / "raw_products.sql",
+    cfg["paths"]["staging"] / "stg_products.sql"
+]
 
 # connect to database and execute sql files
 with duckdb.connect(str(duck_file)) as con:
-    con.execute(sql)
+    for sql_path in sql_files:
+        sql = sql_path.read_text().format(**sql_vars)
+        con.execute(sql)
