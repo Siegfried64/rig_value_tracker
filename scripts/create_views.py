@@ -15,7 +15,7 @@ sql_vars = {
 # sql logic files
 sql_files = [
     cfg["paths"]["sql_raw"] / "raw_products.sql",
-    cfg["paths"]["staging"] / "stg_products.sql"
+    cfg["paths"]["sql_stg"] / "stg_products.sql"
 ]
 
 # connect to database and execute sql files
