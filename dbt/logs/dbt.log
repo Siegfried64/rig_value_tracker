@@ -1,0 +1,75 @@
+[0m10:02:26.035382 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe223cffb60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe225c6d810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe22227f890>]}
+
+
+============================== 10:02:26.037720 | 4414a9ce-1667-436a-8494-79ad947399e2 ==============================
+[0m10:02:26.037720 [info ] [MainThread]: Running with dbt=1.12.8
+[0m10:02:26.038117 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'fail_fast': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'warn_error': 'None', 'no_print': 'None', 'empty': 'None', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'profiles_dir': '/home/siegfried/.dbt', 'version_check': 'True', 'invocation_command': 'dbt init pc_prices', 'log_path': 'logs', 'quiet': 'False', 'use_colors': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'write_json': 'True'}
+[0m10:02:26.044045 [info ] [MainThread]: Creating dbt configuration folder at /home/siegfried/.dbt
+[0m10:02:26.044972 [debug] [MainThread]: Starter project path: /home/siegfried/envs/rig_value_guide/lib64/python3.14/site-packages/dbt/include/starter_project
+[0m10:02:26.046584 [info ] [MainThread]: Setting up your profile.
+[0m10:02:31.378640 [info ] [MainThread]: Profile pc_prices written to /home/siegfried/.dbt/profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m10:02:31.379552 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m10:02:31.379964 [info ] [MainThread]: dbt version: 1.12.8
+[0m10:02:31.380204 [info ] [MainThread]: python version: 3.14.7
+[0m10:02:31.380422 [info ] [MainThread]: python path: /home/siegfried/envs/rig_value_guide/bin/python
+[0m10:02:31.380639 [info ] [MainThread]: os info: Linux-7.2.8-100.fc43.x86_64-x86_64-with-glibc2.42
+[0m10:02:31.448551 [info ] [MainThread]: Using profiles dir at /home/siegfried/.dbt
+[0m10:02:31.448887 [info ] [MainThread]: Using profiles.yml file at /home/siegfried/.dbt/profiles.yml
+[0m10:02:31.449112 [info ] [MainThread]: Using dbt_project.yml file at /home/siegfried/Projects/rig_value_guide/dbt/pc_prices/dbt_project.yml
+[0m10:02:31.450343 [info ] [MainThread]: adapter type: duckdb
+[0m10:02:31.450690 [info ] [MainThread]: adapter version: 1.12.0
+[0m10:02:31.532170 [info ] [MainThread]: Configuration:
+[0m10:02:31.532533 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:02:31.532816 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:02:31.533057 [info ] [MainThread]: Required dependencies:
+[0m10:02:31.533306 [debug] [MainThread]: Executing "git --help"
+[0m10:02:31.534625 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:02:31.534931 [debug] [MainThread]: STDERR: "b''"
+[0m10:02:31.535148 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:02:31.535359 [info ] [MainThread]: Connection:
+[0m10:02:31.535626 [info ] [MainThread]:   database: dev
+[0m10:02:31.535864 [info ] [MainThread]:   schema: main
+[0m10:02:31.536094 [info ] [MainThread]:   path: dev.duckdb
+[0m10:02:31.536302 [info ] [MainThread]:   config_options: None
+[0m10:02:31.536515 [info ] [MainThread]:   extensions: None
+[0m10:02:31.536720 [info ] [MainThread]:   extension_repositories: None
+[0m10:02:31.536930 [info ] [MainThread]:   settings: {}
+[0m10:02:31.537133 [info ] [MainThread]:   external_root: .
+[0m10:02:31.537340 [info ] [MainThread]:   use_credential_provider: None
+[0m10:02:31.537558 [info ] [MainThread]:   attach: None
+[0m10:02:31.537763 [info ] [MainThread]:   filesystems: None
+[0m10:02:31.537967 [info ] [MainThread]:   plugins: None
+[0m10:02:31.538176 [info ] [MainThread]:   disable_transactions: False
+[0m10:02:31.538518 [info ] [MainThread]: Registered adapter: duckdb=1.12.0
+[0m10:02:31.584141 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m10:02:31.622527 [debug] [MainThread]: Using duckdb connection "debug"
+[0m10:02:31.622997 [debug] [MainThread]: On debug: select 1 as id
+[0m10:02:31.623478 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:02:31.638502 [debug] [MainThread]: SQL status: OK in 0.015 seconds
+[0m10:02:31.639229 [debug] [MainThread]: On debug: Close
+[0m10:02:31.639547 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:02:31.639814 [info ] [MainThread]: [32mAll checks passed![0m
+[0m10:02:31.640105 [info ] [MainThread]: Your new dbt project "pc_prices" was created!
+Initialized new project in /home/siegfried/Projects/rig_value_guide/dbt/pc_prices/pc_prices
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:02:31.641166 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 5.704294, "process_in_blocks": "5008", "process_kernel_time": 0.09438, "process_mem_max_rss": "166876", "process_out_blocks": "312", "process_user_time": 1.259325}
+[0m10:02:31.641536 [debug] [MainThread]: Command `dbt init` succeeded at 10:02:31.641465 after 5.70 seconds
+[0m10:02:31.641782 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:02:31.642876 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe2224ae8b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe2230cf0b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fe21a5ee690>]}
+[0m10:02:31.643226 [debug] [MainThread]: Flushing usage events
+[0m10:02:32.920889 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,5 +1,5 @@
 target_id,product_id,source_name,source_product_url,active,fetch_method,notes
-tgt_gpu_rx7800_xt_newegg,gpu_rx7800_xt,newegg,https://www.newegg.com/gigabyte-gv-r78xtgaming-oc-16gd-radeon-rx-7800-xt-16gb-graphics-card-triple-fans/p/N82E16814932657,yes,html_product_page
+tgt_gpu_rx7800_xt_newegg,gpu_rx7800_xt,newegg,https://www.newegg.com/gigabyte-gv-r78xtgaming-oc-16gd-radeon-rx-7800-xt-16gb-graphics-card-triple-fans/p/N82E16814932657,yes,html_product_page,
 tgt_gpu_rtx5090_newegg,gpu_rtx5090,newegg,https://www.newegg.com/gigabyte-gv-n5090gaming-oc-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932761,yes,html_product_page,
 tgt_gpu_rx9070_xt_newegg,gpu_rx9070_xt,newegg,https://www.newegg.com/gigabyte-gv-r9070xtgaming-oc-16gd-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814932751,yes,html_product_page,
 tgt_gpu_B580_newegg,gpu_B580,newegg,https://www.newegg.com/asrock-challenger-b580-cl-12go-arc-b580-12gb-graphics-card-double-fans/p/N82E16814930131,yes,html_product_page,

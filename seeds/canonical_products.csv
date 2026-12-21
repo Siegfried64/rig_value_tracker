@@ -1,7 +1,13 @@
-product_id,category,brand_name,name,tier,capacity_gb,notes
-gpu_rx7800_xt,GPU,AMD,Radeon RX 7800 XT,mid
-gpu_rtx5090,GPU,NVIDIA,GeForce RTX 5090,high
-gpu_rx9070_xt,GPU,AMD,Radeon RX 9070 XT,high
-gpu_B580,GPU,INTEL,Arc B580,budget
-cpu_9_9950_x3d,CPU,AMD,Ryzen 9 9950X3D,high
-cpu_9_7900,CPU,AMD,Ryzen 9 7900,mid
+"product_id","category","brand_name","name","tier","capacity_tb","notes"
+"gpu_rx7800_xt","GPU","AMD","Radeon RX 7800 XT","mid",,
+"gpu_rtx5090","GPU","NVIDIA","GeForce RTX 5090","high",,
+"gpu_rx9070_xt","GPU","AMD","Radeon RX 9070 XT","high",,
+"gpu_B580","GPU","Intel","Arc B580","budget",,
+"cpu_9_9950_x3d","CPU","AMD","Ryzen 9 9950X3D","high",,
+"cpu_9_7900","CPU","AMD","Ryzen 9 7900","mid",,
+"cpu_5_7500F","CPU","AMD","Ryzen 5 7500F","budget",,
+"cpu_i5_12400F","CPU","Intel","Core i5-12400F","budget",,
+"ssd_990_pro","SSD","Samsung","990 Pro","high",2,
+"ssd_sn850X","SSD","WD Black","SN850X","high",4,
+"ssd_p3","SSD","Crucial","P3","mid",4,
+"ssd_bx500","SSD","Crucial","BX500","budget",4,
