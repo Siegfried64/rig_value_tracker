@@ -7,5 +7,5 @@ paths:
   sql_raw: sql/raw
   sql_stg: sql/staging
   logs: logs
-  seeds_source: seeds/source_targets.csv
+  seeds_source: dbt/pc_prices/seeds/source_targets.csv
 
