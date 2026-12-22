@@ -1,0 +1,26 @@
+version: 2
+seeds:
+  - name: canonical_products
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - unique
+      - name: category
+        tests:
+          - accepted_values:
+              values: ['GPU', 'CPU', 'SSD']
+  - name: source_targets
+    columns:
+      - name: target_id
+        tests:
+          - not_null
+          - unique
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('canonical_products')
+                field: product_id
+         
