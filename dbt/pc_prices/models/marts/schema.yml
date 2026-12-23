@@ -22,3 +22,9 @@ marts:
       - name: source_name
         tests:
           - not_null
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - product_id
+            - observed_at
+            - source_name
