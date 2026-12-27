@@ -1,6 +1,6 @@
 version: 2
 
-marts:
+models:
   - name: dim_products
     columns:
       - name: product_id
@@ -29,3 +29,48 @@ marts:
               - product_id
               - observed_at
               - source_name
+  - name: mart_latest_prices
+    columns:
+      - name: latest_price
+        tests:
+          - not_null
+          - dbt_utils.expression_is_true:
+              arguments:
+                expression: "> 0"
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - product_id
+              - source_name
+  - name: mart_price_history
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - product_id
+              - observed_at
+              - source_name
+  - name: mart_category_summary
+    columns:
+      - name: category
+        tests:
+          - not_null
+          - unique
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: category
+      - name: average_price
+        tests:
+          - not_null
+          - dbt_utils.expression_is_true:
+              arguments:
+                expression: "> 0"
+      - name: product_count
+        tests:
+          - not_null
+          - dbt_utils.expression_is_true:
+              arguments:
+                expression: "> 0"
+    
