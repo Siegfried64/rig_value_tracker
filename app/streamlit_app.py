@@ -19,4 +19,21 @@ df = load_price_history()
 st.title("Rig Value Guide")
 st.write("Hardware price tracking and analysis")
 
-st.scatter_chart(df, x="observed_at", y="price", color="product_name")
+products = sorted(df["product_name"].unique())
+
+selected_products = st.multiselect(
+    "Select products",
+    options=products,
+    default=products
+)
+
+filtered_df = df[
+    df["product_name"].isin(selected_products)
+]
+
+st.scatter_chart(
+    filtered_df,
+    x="observed_at",
+    y="price",
+    color="product_name"
+)
