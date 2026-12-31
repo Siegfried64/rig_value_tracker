@@ -1,0 +1,18 @@
+user:
+  outputs:
+    default:
+      account: VN34445.us-east-2.aws
+      auth_type: keypair
+      client_session_keep_alive: false
+      connect_retries: 3
+      connect_timeout: 30
+      database: PC_DBT_DB
+      private_key_path: /tmp/.dbt/keyfile.pem
+      retry_on_database_errors: true
+      role: PC_DBT_ROLE
+      schema: dbt_SBlaydes
+      threads: 2
+      type: snowflake
+      user: PC_DBT_USER
+      warehouse: PC_DBT_WH
+  target: default

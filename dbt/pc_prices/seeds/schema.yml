@@ -9,7 +9,8 @@ seeds:
       - name: category
         tests:
           - accepted_values:
-              values: ['GPU', 'CPU', 'SSD']
+              arguments:
+                values: ['GPU', 'CPU', 'SSD']
   - name: source_targets
     columns:
       - name: target_id

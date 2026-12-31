@@ -26,8 +26,14 @@ data/duckdb/*
 # dbt
 dbt/pc_prices/target/
 dbt/pc_prices/dbt_packages
+target/
+dbt_packages/
+logs/
+dbt_modules/
 
 # OS/editor
 .DS_Store
 .vscode/
 .idea/
+
+
